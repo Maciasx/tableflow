@@ -1,0 +1,12 @@
+# Backend
+backend/build/
+backend/.gradle/
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+
+# Inne
+.DS_Store
+*.env
